@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe — Night Mode</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <div class="app">
+        <header class="topbar">
+            <h1 class="logo">Tic Tac Toe</h1>
+            <div class="controls">
+                <div id="mode-select" class="mode-select">
+                    <button class="mode-btn" onclick="setMode('pvp')">👥 2 Players</button>
+                    <button class="mode-btn" onclick="setMode('pvc')">🤖 vs Computer</button>
+                </div>
+                <button class="ghost restart" onclick="resetGame()">🔄 Restart</button>
+            </div>
+        </header>
+
+        <main class="main">
+            <p id="status" class="status">Choose a mode to start</p>
+            <div id="board" class="board" aria-label="Tic Tac Toe board"></div>
+        </main>
+
+        <footer class="footer">Tip: Click any cell to play — enjoy the neon vibes ✨</footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
